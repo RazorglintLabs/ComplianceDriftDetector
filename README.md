@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./Premium%20CDD%20Compliance%20Shield%20Logo.png" alt="CDD — Compliance Drift Detector logo" width="300" />
+
 # COMPLIANCE DRIFT DETECTOR
 **Deterministic policy-to-evidence checkpoint analysis**
 
